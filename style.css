@@ -1,0 +1,42 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.6s ease;
+  height: 100vh;
+  gap: 20px;
+  margin: 0;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 20px;
+  font-weight: 600;
+  outline: none;
+}
+
+.colorBtnGroup {
+  display: flex;
+  gap: 20px;
+}
+
+.btnRed {
+  color: red;
+  border-color: red;
+}
+
+.btnBlue {
+  color: blue;
+  border-color: blue;
+}
+
+.btnGreen {
+  color: green;
+  border-color: green;
+}
+
+.btnOrange {
+  color: orange;
+  border-color: orange;
+}
